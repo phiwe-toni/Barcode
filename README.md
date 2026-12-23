@@ -26,9 +26,9 @@ private company policy documents to this public repository.
 
 Never put API keys in notebook source or outputs. Set `OPENAI_API_KEY` in the
 runtime environment or enter it through a hidden prompt. A credential was
-previously committed in `Ai_chatbot.ipynb`; removing it from the current file
-does not remove it from Git history. Revoke it with its provider and review
-the repository's secret-scanning alert before reusing any credential.
+committed in `Ai_chatbot.ipynb` and remains in the current tracked source and
+Git history. Revoke it with its provider. This pull request does not remove
+the credential; do not run the chatbot until a separate cleanup is merged.
 
 This chatbot is a learning demo, not an HR policy authority. Verify answers
 against the source document.
